@@ -1,0 +1,10 @@
+,value
+variables,721.0
+constraints,730.0
+nonzeros,2348.0
+solve_ms,11.00015640258789
+dual_objective,95.11323492195814
+full_buckets,150.0
+partial_buckets,20.0
+better calls at status-quo volumes,56.80096829690636
+different situations faced,-0.5171371046851179

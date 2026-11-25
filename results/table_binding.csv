@@ -1,0 +1,5 @@
+constraint,count,binding
+C1 flow balance,8,8
+C2b bucket caps,620,150
+C4 variety caps,31,0
+C5b adjustment budget,1,1
